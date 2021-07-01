@@ -1,6 +1,21 @@
 This is a tutorial that will take you through the process of adding your own quests to the fey questline.
 
 In your data pack or mod's data folder, you need to create another folder named `feywild_quests` inside of which you need to create your own json file for each quest, the name doesn't matter but it **must** contain the following :
+
+{  
+  "type": "quest",  
+  "id": 201,  
+  "lines": 6,  
+  "link": 202,  
+  "reputation": 7,  
+  "canSkip": false,  
+  "reward": {  
+    "item": "minecraft:air",  
+    "count": 1  
+  },  
+  "sound": "NULL",  
+  "extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"  
+}
   
 ***
 
@@ -12,7 +27,7 @@ This field should always be set equal to `quest`.
 ***
 * `id` - `"id" : 0`  
 
-This field needs to be set to an integer, if you want to create a new quest assign it a value that wasn't used and if you want to replace an existing quest then assign it a used value. Quests for the spring fey should have a value between 0 - 100, quests for the summer fey should have a value between 101 - 200, quests for the autumn fey should have a value between 201 - 300 and quests for the winter fey should have a value between 301 - 400.
+This field needs to be set to an integer, if you want to create a new quest assign it a value that wasn't used and if you want to replace an existing quest then assign it a used value and set the name of the json the quest you want replaced. Quests for the spring fey should have a value between 0 - 100, quests for the summer fey should have a value between 101 - 200, quests for the autumn fey should have a value between 201 - 300 and quests for the winter fey should have a value between 301 - 400.
   
 ***
 
@@ -86,21 +101,3 @@ Here is an example where the player has to give 9 potatoes to the autumn fey:
 `"extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"`
 
 ***
-
-So after all of that here is how the complete file should look.
-
-  
-{  
-  "type": "quest",  
-  "id": 201,  
-  "lines": 6,  
-  "link": 202,  
-  "reputation": 7,  
-  "canSkip": false,  
-  "reward": {  
-    "item": "minecraft:air",  
-    "count": 1  
-  },  
-  "sound": "NULL",  
-  "extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"  
-}
