@@ -34,7 +34,10 @@ This field needs to be set to an integer, if you want to create a new quest assi
 * `lines` - `"lines" : 0`  
 
 This field represents the number of lines that the fey should display in the GUI the lines that you want to display should be added to your lang file.
-The text lines have to use the following syntax when defined: `"quest.feywild.quest_QUEST-ID_message_MESSAGE-LINE"` where the quest id has to be the `id` you have assigned to your current quest and `message line` has to be an integer between 1 - `lines` which tells the fey in which order you want to display the lines.
+The text lines have to use the following syntax when defined: `"quest.feywild.quest_QUEST-ID_message_MESSAGE-LINE"` where the quest id has to be the `id` you have assigned to your current quest and `message line` has to be an integer between 1 - `lines` which tells the fey in which order you want to display the lines.  
+
+Text lines should be added using the lang 
+
 
   ***
 
