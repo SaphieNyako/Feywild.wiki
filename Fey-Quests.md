@@ -37,6 +37,7 @@ In your data pack or mod's data folder, you need to create another folder named 
     "count": 9
 
   }
+
 }`
   
 ***
