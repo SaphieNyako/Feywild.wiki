@@ -24,17 +24,17 @@ In your data pack or mod's data folder, you need to create another folder named 
 
   `"icon": {`
 
-    `"item": "minecraft:potato",`
+    "item": "minecraft:potato",
 
-    `"count": 1`
+    "count": 1
 
   `},`
 
   `"reward": {`
 
-    `"item": "minecraft:potato",`
+    "item": "minecraft:potato",
 
-    `"count": 9`
+    "count": 9
 
   `}`
 
