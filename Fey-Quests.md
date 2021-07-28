@@ -104,19 +104,19 @@ How many times should the action be executed
 What item should the player use for completing the action. For the kill action this represents the item with which the player should kill the target and for a use action this represents the item that the player must use on the entity.  
 
 Here is an example where the player has to give 9 potatoes to the autumn fey:  
-`"extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"`
+* `"extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"`
 
 ***
- `text`-`"text": "quest.feywild.autumn.potatoes"`
+* `text`-`"text": "quest.feywild.autumn.potatoes"`
 
 The text can either be a reference to a lang file or be **plain text**!
 
 ***
-`name`-`"name": "quest.feywild.name.autumn.potatoes"`
+* `name`-`"name": "quest.feywild.name.autumn.potatoes"`
 
 The name can either be a reference to a lang file or be plain text!
 ***
-`icon`- `"icon": {`
+* `icon`- `"icon": {`
 
 `"item": "minecraft:potato",`
 
