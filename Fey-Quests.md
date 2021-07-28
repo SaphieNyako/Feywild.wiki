@@ -75,16 +75,6 @@ Set to true if you want the quest to be repeatable, and to false if not.
 
 ***
 
-
-* `reward`   -
-`"reward" : {`  
-    `"item": "minecraft:air",`  
-    `"count": 1`  
-`}`
-
-The item reward that the player gets after completing the current task, give air if no reward is necessary.
-***
-
 * `sound` - `"sound" : "NULL"`   
 This field represents the path to the sound you want the fey to play when the player starts to talk with it. For example, we use the summoning sound for the first quest with each faction: `"feywild:summoning_spring_pixie"`. If you don't want any sound to be played give it the value of `NULL`.
 ***
@@ -135,4 +125,12 @@ The name can either be a reference to a lang file or be plain text!
 `},`
 
 The icon is a reference to an item. If there are multiple required quests or repeatable quests there will be icons displayed to represent the quest. 
+***
+* `reward`   -
+`"reward" : {`  
+    `"item": "minecraft:air",`  
+    `"count": 1`  
+`}`
+
+The item reward that the player gets after completing the current task, give air if no reward is necessary.
 ***
