@@ -69,14 +69,13 @@ This field tells the fey how much reputation the player should get after complet
 
 ***
 
+* `sound` - `"sound" : "NULL"`   
+This field represents the path to the sound you want the fey to play when the player starts to talk with it. For example, we use the summoning sound for the first quest with each faction: `"feywild:summoning_spring_pixie"`. If you don't want any sound to be played give it the value of `NULL`.
+***
 * `repeatable`-`"repeatable": false`
 
 Set to true if you want the quest to be repeatable, and to false if not. 
 
-***
-
-* `sound` - `"sound" : "NULL"`   
-This field represents the path to the sound you want the fey to play when the player starts to talk with it. For example, we use the summoning sound for the first quest with each faction: `"feywild:summoning_spring_pixie"`. If you don't want any sound to be played give it the value of `NULL`.
 ***
   
 * `extraData` - `"extraData" : "NULL"`  
