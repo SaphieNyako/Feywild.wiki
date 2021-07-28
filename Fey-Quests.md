@@ -39,7 +39,7 @@ Note: Do not change the begin.json quests.
 
   
 ***
-* 'requirements' "requirements": "feywild:autumn_init",
+* `requirements`-`"requirements": "feywild:autumn_init"`
 This field indicates wich quest is required to advance to this quest.
 
 
