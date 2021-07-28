@@ -2,19 +2,24 @@ This is a tutorial that will take you through the process of adding your own que
 
 In your data pack or mod's data folder, you need to create another folder named `feywild_quests` inside of which you need to create your own json file for each quest, the name doesn't matter but it **must** contain the following :
 
-{  
-  "type": "quest",  
-  "id": 201,  
-  "lines": 6,  
-  "link": 202,  
-  "reputation": 7,  
-  "canSkip": false,  
-  "reward": {  
-    "item": "minecraft:air",  
-    "count": 1  
-  },  
-  "sound": "NULL",  
-  "extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato"  
+{
+  "type": "quest",
+  "id": "feywild:autumn_potatoes",
+  "requirements": "feywild:autumn_init",
+  "reputation": 5,
+  "sound": "NULL",
+  "repeatable": false,
+  "extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato",
+  "name": "quest.feywild.name.autumn.potatoes",
+  "text": "quest.feywild.autumn.potatoes",
+  "icon": {
+    "item": "minecraft:potato",
+    "count": 1
+  },
+  "reward": {
+    "item": "minecraft:potato",
+    "count": 9
+  }
 }
   
 ***
@@ -25,21 +30,20 @@ In your data pack or mod's data folder, you need to create another folder named 
 This field should always be set equal to `quest`.
   
 ***
-* `id` - `"id" : 0`  
+* `id` - `"id" : quest_identifier_name`  
 
-This field needs to be set to an integer, if you want to create a new quest assign it a value that wasn't used and if you want to replace an existing quest then assign it a used value and set the name of the json the quest you want replaced. Quests for the spring fey should have a value between 0 - 100, quests for the summer fey should have a value between 101 - 200, quests for the autumn fey should have a value between 201 - 300 and quests for the winter fey should have a value between 301 - 400.
+This field needs to be set to a string, if you want to create a new quest assign it a unique name.
+If you want to replace an existing quest then assign it the used name and set the name of the json the quest you want replaced.
+
+Note: Do not change the begin.json quests. 
+
   
 ***
-
-* `lines` - `"lines" : 0`  
-
-This field represents the number of lines that the fey should display in the GUI the lines that you want to display should be added to your lang file.
-The text lines have to use the following syntax when defined: `"quest.feywild.quest_<id>_message_<line>"` where the quest id has to be the `id` you have assigned to your current quest and `message line` has to be an integer between 1 - `lines` which tells the fey in which order you want to display the lines.  
-
-Text lines should be added in your `lang` folder inside of a resourcepack (if you are not making a mod) or the resourcepack part of your mod inside of your `assets` folder
+* 'requirements' "requirements": "feywild:autumn_init",
+This field indicates wich quest is required to advance to this quest.
 
 
-  ***
+***
 
 * `reputation` - `"reputation" : 0`  
 
@@ -47,19 +51,11 @@ This field tells the fey how much reputation the player should get after complet
 
 ***
 
-* `link` - `"link" : 1`  
+* 'repeatable'-  "repeatable": false,
 
-This field tells the what the next quest id should be.
+Set to true if you want the quest to be repeatable, and to false if not. 
 
 ***
-  
-
-
-* `canSkip` - `"canSkip" : false`  
-
-This field tells the fey whether your quest can be skipped just, useful for completion messages.
-
-  ***
 
 
 * `reward`   -
