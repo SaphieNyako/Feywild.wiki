@@ -2,43 +2,43 @@ This is a tutorial that will take you through the process of adding your own que
 
 In your data pack or mod's data folder, you need to create another folder named `feywild_quests` inside of which you need to create your own json file for each quest, the name doesn't matter but it **must** contain the following :
 
-`{
+`{`
 
-  "type": "quest",
+  `"type": "quest",`
 
-  "id": "feywild:autumn_potatoes",
+  `"id": "feywild:autumn_potatoes",`
 
-  "requirements": "feywild:autumn_init",
+  `"requirements": "feywild:autumn_init",`
 
-  "reputation": 5,
+  `"reputation": 5,`
 
-  "sound": "NULL",
+  `"sound": "NULL",`
 
-  "repeatable": false,
+  `"repeatable": false,`
 
-  "extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato",
+  `"extraData": "TARGET feywild:autumn_pixie ACTION use TIMES 9 USING minecraft:potato",`
 
-  "name": "quest.feywild.name.autumn.potatoes",
+  `"name": "quest.feywild.name.autumn.potatoes",`
 
-  "text": "quest.feywild.autumn.potatoes",
+  `"text": "quest.feywild.autumn.potatoes",`
 
-  "icon": {
+  `"icon": {`
 
-    "item": "minecraft:potato",
+    `"item": "minecraft:potato",`
 
-    "count": 1
+    `"count": 1`
 
-  },
+  `},`
 
-  "reward": {
+  `"reward": {`
 
-    "item": "minecraft:potato",
+    `"item": "minecraft:potato",`
 
-    "count": 9
+    `"count": 9`
 
-  }
+  `}`
 
-}`
+`}`
   
 ***
 
