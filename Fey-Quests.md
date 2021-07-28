@@ -127,12 +127,12 @@ The text can either be a reference to a lang file or be **plain text**!
 
 The name can either be a reference to a lang file or be plain text!
 ***
-`icon`- `"icon": {
+`icon`- `"icon": {`
 
-"item": "minecraft:potato",
+`"item": "minecraft:potato",`
 
-"count": 1
-},`
+`"count": 1`
+`},`
 
 The icon is a reference to an item. If there are multiple required quests or repeatable quests there will be icons displayed to represent the quest. 
 ***
