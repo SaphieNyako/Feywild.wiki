@@ -51,7 +51,7 @@ This field tells the fey how much reputation the player should get after complet
 
 ***
 
-* 'repeatable'-  "repeatable": false,
+* `repeatable`-`"repeatable": false`
 
 Set to true if you want the quest to be repeatable, and to false if not. 
 
