@@ -32,6 +32,15 @@ In your data pack or mod's data folder, you need to create another folder named 
       "amount": 2,  
       "id": "feywild:item"  
     }  
+  ],  
+  "rewards": [  
+    {  
+      "item": {  
+        "item": "minecraft:sweet_berries",  
+        "count": 6  
+      },  
+      "id": "feywild:item"  
+    }  
   ]  
 }  
 ```
@@ -75,3 +84,31 @@ The `description` is the actual message displayed to the player, it should conta
 
 ***
 
+* `rewards`
+
+Contains a list of items that are given to the player as a reward for completing the quest.
+
+***
+
+* `tasks`
+
+Contains a list of tasks the player has to do in order to complete the quest.
+
+`times` - defines the number of times a specific repeatable action must be performed to complete a task 
+
+`id` - defines the action that the player has to complete
+
+Currently, there are 4 types of actions a player can complete.
+1. craft - repeatable
+* requires an `item` field that contains the specific item required that the player must craft
+2. fey_gift - repeatable
+* requires an `item` field that contains the specific item the player has to give to the fey  
+3. item - non-repeatable
+* does not work with `times`
+* requires an `item` field that contains the specific item required for the player to have in their inventory
+* requires a field called `amount` telling the amount of the specific item
+4. kill - repeatable
+* requires an `entity` field that contains the specific entity the player must kill
+
+
+Here you can find all of the quests added by the mod: [QUESTS](https://github.com/SaphieNyako/Feywild/tree/feature/cleanup/src/generated/resources/data/feywild/feywild_quests)
