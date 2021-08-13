@@ -99,15 +99,15 @@ Contains a list of tasks the player has to do in order to complete the quest.
 `id` - defines the action that the player has to complete
 
 Currently, there are 4 types of actions a player can complete.
-1. craft - repeatable
+1. `craft` - repeatable
 * requires an `item` field that contains the specific item required that the player must craft
-2. fey_gift - repeatable
+2. `fey_gift` - repeatable
 * requires an `item` field that contains the specific item the player has to give to the fey  
-3. item - non-repeatable
+3. `item` - non-repeatable
 * does not work with `times`
 * requires an `item` field that contains the specific item required for the player to have in their inventory
 * requires a field called `amount` telling the amount of the specific item
-4. kill - repeatable
+4. `kill` - repeatable
 * requires an `entity` field that contains the specific entity the player must kill
 
 
