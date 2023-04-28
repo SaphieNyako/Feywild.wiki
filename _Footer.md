@@ -46,3 +46,22 @@
 `Oh- it's a sheep? It's so fluffy!`
  
 ***
+
+**Quest 3 - Start: A Pinch of Pixie Dust!**
+
+It must be lonely without his friends all the way up in the sky!
+Wait- it can't fly!? But flying is the best thing there is!
+Let's find a way to make it fly
+Oh! I know-- let's use some fey dust on him!
+I'm so smart, ehehee!
+
+**Objective:** Use fey dust on a sheep 3 times.
+
+**Quest 3 - Complete: Stick the Landing!**
+
+`You made him fly! He must've been so happy! `
+`...Maybe we should've taught it how to land; it's broken now... `
+`Luckily, I captured the spirits of all the sheep you brutally murdered before they where taken by the Winter Court`
+`Now we can play with our fluffy friends from the sky whenever we want!`
+ 
+***
