@@ -329,3 +329,22 @@ Can't find your answers below?
 `...Was it just one night? Or two? Or more... -`
  
 ***
+
+**Quest 16 - Start: Golden Honey**
+
+`Now that we're in the Feywild we should definitely get an offering for Prince Oberon, or he might get upset!`
+`I still can't believe you ate both cakes!`
+`Oh- I know! We could steal one of those delicious golden magical honeycombs from the Summer Court`
+`But, bee careful-- - The pixie giggles - about those Bee Knights patrolling the area! Don't get stung!`
+
+**Objective:** Go to the Golden Seelie Fields biome in the Feywild dimension. Obtain a magical honey comb from the Beekeep structure.
+
+**Important Note:** The Beekeep found in the Golden Seelie Fields biome. It has a special display glass block holding the magical honey comb required for this quest. Becareful for any Bee Knights nearby they will attack you once you interact with the glass or any block nearby. Tap the display glass repeated by left clicking.  
+
+**Quest 16 - Complete: Partners in Crime**
+
+`I hope you didn't kill those Bee Knights, or we might get in trouble with Queen Titania.`
+`Oh, sweet-- the Honey! All mine now!`
+`No-no-no, it's for Prince Oberon. I'll make sure he will receive our offering!`
+`- When the pixie returns, she has some honey on her cheeks. - `
+`Welp- we're wanted Honey Thieves now!`
