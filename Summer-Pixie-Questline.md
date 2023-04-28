@@ -18,3 +18,30 @@ Can't find your answers below?
 `Here's your ticket into the Feywild. Don't lose it, or you owe me another Pixie Orb!`
  
 ***
+
+**Quest 1 - Start: I'm not Insulting You**
+
+`Just my luck I end up with someone like you...`
+`- The pixie looks at you from top to bottom with a disdainful look on her face. – `
+`Not much muscle, though that might be normal for its kind... And their look... Might not be the brightest. ...Hey!`
+`Stop gasping! I'm not insulting you- I'm assessing you! There's a difference!`
+`If you want to be part of the Golden Seelie Court, you'd better look the part; I can't present you as my champion before Queen Titania when you look like this! `
+
+`Obtain yourself a human-size Golden Chestplate and Helmet!`
+`Don't look at me like that-- I'm not paying for it!`
+`Go on; present yourself to me when you are properly attired.`
+`The audacity... - the Pixies rolls her eyes. -`
+
+**Objective:** Obtain a golden chestplate and a golden helmet.
+
+**Quest 1 - Complete: Worthy**
+
+`...Oh, you're back? ...Alright, let me take another look at you!`
+`–  The pixie looks over you again with a less disdainful look; you can detect a small smile. –`
+`Turn around... once more... again!`
+`- The pixie laughs at that. - `
+`I guess it's an improvement. You are worthy of my insults now!`
+
+***
+
+  
