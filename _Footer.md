@@ -312,3 +312,20 @@ Can't find your answers below?
 `Yes, they're huge! Or you just got smaller... Ehehee.`
 
 ***
+
+**Quest 16 - Start: Dandelion Race**
+
+`Let's do a race to see who can pop the Dandelion fluff the fastest!`
+`Loser has to play with the other all night long!`
+`Ready! Set! Hey-- no fair!`
+
+**Objective:** Destroy the top of a giant Dandelion flower 5 times.
+
+**Quest 16 - Complete: Best Time Ever!**
+
+`Huff, puff... you cheated! Hmph! `
+
+`You lose track of the time and play with the Pixie all through the night.`
+`...Was it just one night? Or two? Or more... -`
+ 
+***
