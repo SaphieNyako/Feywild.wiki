@@ -36,6 +36,7 @@
 `Let's stargaze tonight; maybe we'll see a shooting star!`
 
 **Objective:** Obtain a stack of white wool(3).
+
 **Important Note:** This has to be a stack of 3 not seperate items.
 
 **Quest 2 - Complete: Cotton Candy?**
