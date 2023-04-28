@@ -135,7 +135,26 @@ Can't find your answers below?
 
 ***
 
+**Quest 6 - Start: A New Mission**
 
+`Champion! Something awful has happened...!`
+`The Shadow Court has returned and their Endermen have stolen The Elytra!`
+`Why do you look so confused? Oh, right- where to begin...!`
+`The Elytra is the property of the Golden Seelie Court because it can only be owned by the strongest court!`
+`...Right, the Shadow Court...`
+`Um... Maybe we should find a Librarian who can give us access to ancient books?`
+
+**Objective:** Find a Library structure.
+
+**Quest 6 - Complete: Cloak of the Summer Court**
+
+`Due to our latest victory and offering, we're selected as one of the few to go on a mission to retrieve The Elytra.`
+`We are not to return without it, or punishment awaits us!`
+`I hope my faith in you was just; first, let's look for information about the Shadow Court!`
+
+***
+
+  
  
  
   
