@@ -83,5 +83,23 @@ Can't find your answers below?
 
 ***
 
- 
+**Quest 4 - Start: Such Inconvenience**
+
+`-The pixie makes another sigh. - You're still alive...? Why do you keep persisting, mortal?`
+`Though... as much as I would like to be your friend, your presence in the mortal realm is required. Maybe we should postpone our friendship... And strengthen your soul by keeping it bound to this plane.`
+`So... why don't you collect ten Soul Shards for me... I'll trade them for a Totem of Undying.`
+
+**Objective:** Obtain a stack of soul shards(10) using your new scythe.
+
+**Important Note:** When undead monsters are killed with the scythe there is a chance a soul shard will drop. 
+
+**Quest 4 - Complete: Don't You Think...?**
+
+`You collected them all? I am so... impressed. I guess I made this for nothing.`
+`- The pixie has made you a tombstone and dug a fresh grave. -`
+`Does look comfortable... I envy you, it looks like a nice resting place. `
+`- The pixie momentarily considers taking a nap on your grave. -`
+`Here-- take this.`
+
+**Reward:** Totem of Undying.
    
