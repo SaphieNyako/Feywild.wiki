@@ -237,6 +237,8 @@ Can't find your answers below?
 
 `- You kneel before Queen Titania, ready to be knighted and to recieve your everlasting reward: a Magical Touch from the Queen herself... Embracing the magic of the Fey, You become one of them- leaving behind your mortal life to join their realm... simultaneously their Champion, and their Friend. -`
 
+**Reward:** Pixie Wing Tiara
+
 - END OF CHAPTER 2-
  
  
