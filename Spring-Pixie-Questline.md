@@ -436,4 +436,6 @@ Can't find your answers below?
 `You become one of the Fey and join their Realm to forever play in the Blossoming Wealds as the last breath leaves your body. -`
 `- You had the best time ever! `
 
+**Reward:** Pixie Wing Tiara
+
 -END OF CHAPTER 2
