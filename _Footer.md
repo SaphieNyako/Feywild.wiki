@@ -49,11 +49,11 @@
 
 **Quest 3 - Start: A Pinch of Pixie Dust!**
 
-It must be lonely without his friends all the way up in the sky!
-Wait- it can't fly!? But flying is the best thing there is!
-Let's find a way to make it fly
-Oh! I know-- let's use some fey dust on him!
-I'm so smart, ehehee!
+`It must be lonely without his friends all the way up in the sky!`
+`Wait- it can't fly!? But flying is the best thing there is!`
+`Let's find a way to make it fly`
+`Oh! I know-- let's use some fey dust on him!`
+`I'm so smart, ehehee!`
 
 **Objective:** Use fey dust on a sheep 3 times.
 
