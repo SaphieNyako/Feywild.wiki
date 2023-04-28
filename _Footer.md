@@ -290,3 +290,23 @@ Can't find your answers below?
  
 ***
 
+**Quest 14 - Start: She Lied!**
+
+`We should visit our Court first! `
+
+`The Blossoming Wealds are so pretty- so many flowers and creatures!`
+`Let's go! I'll introduce you to my favorite sheep friends!`
+`Hmm? Oh, I knew what a sheep was! I just wanted to see if you would make it fly and let it die!`
+`And you did, so I knew we would be bestest friends!`
+
+**Objective:** Go to the blossoming wealds biome in the Feywild dimension.
+
+**Quest 14 - Complete: Bestest Friends Forever**
+
+**Important Note:** The blossoming wealds biome is located in the Feywild dimension, you require a teleportation orb to go there. You will receive this by completing the 'Teleportation Orb' quest. 
+
+`Why're you still upset I lied to you? We had fun, didn't we?`
+`Now our sheep friends will be able to play with us forever in the Blossoming Wealds.`
+
+`Look at those dandelions-- aren't they fluffy?`
+`Yes, they're huge! Or you just got smaller... Ehehee.`
