@@ -108,3 +108,21 @@ Can't find your answers below?
 
 ***
 
+**Quest 6 - Start: Knowledge**
+
+`Still want to know more about the other Courts? But I told you everything: we're awesome and fun and the others are boring!`
+`I mean, we could go to the Feywild and visit the other Courts, but... I don't know how adventurers can cross the veil and enter our lands.`
+`Maybe we could visit a Library? $(n)- You try to explain to the little pixie what a library is. - `
+`Oh. That sounds boring...`
+`Wait, are there books about food? Count me in!`
+
+**Objective:** Find a library structure in the overworld.
+
+**Important Note:** Library can be found in plains.
+
+**Quest 6- Start: Disappointment**
+
+`... `
+`- The pixie makes a small sigh. -`
+
+***
