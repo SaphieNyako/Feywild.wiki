@@ -70,6 +70,8 @@ Can't find your answers below?
 
 **Objective:** Obtain a zombie with your new scythe.
 
+**Important Note:** The winter's  reapers scythe has a special ability that will increase the drop rate of heads when used on undead. 
+
 **Quest 3 - Complete: Queen of Winter**
 
 `As our new Soul Reaper, you'd better look the part. `
