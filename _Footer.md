@@ -10,8 +10,9 @@ Go to our discord for help! https://discord.gg/qvXY85dWDV
 
 `Let's go- let's go already! But wait-- you need to craft a chest to store all our treasures!`
 
-**Objective:**Craft a minecraft chest(non-modded) in a crafting table.
-**Important Note:** `If you craft a Quark chest or other modded chest this won't work. It has to be a normal minecraft chest. `
+**Objective:** Craft a minecraft chest(non-modded) in a crafting table.
+
+**Important Note:** If you craft a Quark chest or other modded chest this won't work. It has to be a normal minecraft chest.
 
 **Quest 1 - Complete: Let's Go!**
 
