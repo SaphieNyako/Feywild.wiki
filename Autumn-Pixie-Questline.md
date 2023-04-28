@@ -22,4 +22,27 @@ Can't find your answers below?
 
 ***
 
+**Quest 1 - Start: Adventuring Days**
+
+`Oh my- an adventurer?`
+`- The pixie looks you over from top to bottom, as though she is peering into your soul. -`
+`I see...`
+`You won't need that sword while I'm around-- well, except maybe as a cooking knife.`
+`Why don't you let me hold on to that iron sword for you?`
+`- The pixie holds out her hands, and somehow you feel tempted to give up your adventuring days and stay in her warm embrace. -`
+`Aww, don't worry; I'll protect you from now on!`
+
+**Objective:** Gift your pixie a iron sword.
+
+**Quest 1 - Complete: An Arrow to the Knee**
+
+`Thank you, darling! You are so adorable, no need to be nervous.`
+`I think I'll feel right at home with you.`
+`As they say: $(autumn)'Home is where the heart is!' - The pixie winks at you. -`
+
+
+`Just relax; let's make this a nice and comfy place to live in!`
+  
+***
+
   
