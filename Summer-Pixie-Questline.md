@@ -111,6 +111,31 @@ Can't find your answers below?
 
 ***
 
+**Quest 5 - Start: Know Your Place!**
+
+`Ah- my Champion!`
+`- The pixie appears to be rather vibrant today. -`
+`I'm in a good mood? I'm not normally?`
+`I'm just pleased with my accomplishments of late!`
+`Yes, yes, you had some part in that as well!`
+`You leave me no choice but to settle here with you.`
+`Now, grow some Summer Tree Saplings so I feel more at home! Hmph...`
+`- The pixie smiles happily. -`
+
+**Objective:** Grow a summer tree sapling into a tree while the pixie is nearby.
+
+**Quest 5 - Complete: Friends?**
+
+`We make a pretty good team, you and I. Thanks for being my champion!`
+`...What! You'd rather be friends? - The pixie blushes. -`
+`Seems you still don't know your place, huh?`
+`Though... I wouldn't mind...`
+
+-End of Chapter 1-
+
+***
+
+
  
  
   
