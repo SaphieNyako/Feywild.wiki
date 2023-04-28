@@ -215,7 +215,30 @@ Can't find your answers below?
 
 ***
 
+**Quest 10 - Start: The End?**
 
+`You defeated them! You actually did it! - The pixie hugs you tightly. - As promised, I'll tell you my name... - `
+`The pixie whispers her name in your ear. You expected the contract to burn-- but instead it gained a new glow, with a different kind of magic. -`
+`Since you're no longer bound to a contract, you're free to go now...`
+`I'll just... look for The Elytra by myself, I guess...`
+
+**Objective:** Obtain the elytra.
+
+**Quest 10 - Complete: The End**
+
+`We found it! We did it! Together!`
+`I didn't expect you to stay... W-why did you stay?`
+`What...? - The pixie turns red and waves her arms around in panic. - ...We're...friends?`
+`- The pixie pauses at that, before smiling happily. -`
+`The audacity! Friends! Hmph... You wish!?`
+`Thanks, friend... Let's go home!`
+
+`- You and your pixie friend return home to the Summer Court. As you arrive at the World Tree in the Golden Seelie Fields, a horde of Summer Fey await your arrival. They cheer for the Summer Court's newest heroes! -`
+
+`- You kneel before Queen Titania, ready to be knighted and to recieve your everlasting reward: a Magical Touch from the Queen herself... Embracing the magic of the Fey, You become one of them- leaving behind your mortal life to join their realm... simultaneously their Champion, and their Friend. -`
+
+- END OF CHAPTER 2-
+ 
  
  
   
