@@ -5,7 +5,7 @@ Can't find your answers below?
 
 ***
 
-**Repeatble Quest - Start: Teleportation Orb**
+**Repeatble Quest - Start: Teleportation Orb** (Available after Quest 8)
 
 `So! In order to go to the Feywild, you'll have to give me a Pixie Orb! `
 `Capture another Fey inside an Eye of Ender to make one, and I can use it to give you a way in!`
@@ -15,7 +15,7 @@ Can't find your answers below?
 
 **Repeatable Quest - Complete: Pixie Orb**
 
-If you need any more of them, just bring me another Pixie Orb!
+`If you need any more of them, just bring me another Pixie Orb!`
  
 ***
 
