@@ -248,6 +248,8 @@ Can't find your answers below?
 `You become one of the fey and leave your adventurous life behind; it was good and full of memories.`
 `'Don't worry,' the Fey says, 'your canine friend will be there too; after all, they tried to protect you... loyal 'till the end!'-`
 
+**Reward:** Pixie Wing Tiara
+
 - END OF CHAPTER 2 -
     
   
