@@ -194,7 +194,29 @@ Can't find your answers below?
 
 ***
 
+**Quest 9 - Start: What's in a Name**
 
+`A dragon?! It's an Ender Dragon!`
+`- The pixie hides behind you. -`
+`Are you able to take it down?`
+`Please be careful...! It's okay if we can't get the Elytra; we'll just be exiles forever! But... I'd rather spend eternity being hunted down, as long as it's with you!`
+`- The pixie clings on to you, sobbing. -`
+`I'm sorry!! I tricked you into making a contract by saying your name! I just wanted a champion of my own! I'm sorry!`
+`If we make it, I'll tell you my name, and you won't be bound any longer! I promise!!`
+
+**Objective:** Get the last hit killing the Ender Dragon.
+
+**Quest 9 - Complete: As Promised**
+
+`You defeated them! You actually did it! - The pixie hugs you tightly. - As promised, I'll tell you my name... - `
+`The pixie whispers her name in your ear. You expected the contract to burn-- but instead it gained a new glow, with a different kind of magic. -`
+`Since you're no longer bound to a contract, you're free to go now...`
+`I'll just... look for The Elytra by myself, I guess...`
+
+***
+
+
+ 
  
   
  
