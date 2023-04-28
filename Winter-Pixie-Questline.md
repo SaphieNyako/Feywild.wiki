@@ -191,5 +191,27 @@ Can't find your answers below?
 
 ***
 
+**Quest 10 - Start: The End?**
+
+``Wait... you actually defeated it? ...Very well; as promised. ``
+``- The pixie whispers her name to you. - Be kind to me, mortal.``
+``If we find the Elytra, your soul will be your own again...``
+
+**Objective:** Obtain the Elytra.
+
+**Quest 10 - Complete: The End**
+
+`We found it... and you're still alive. I guess I serve you now, Master... - The pixie goes wide-eyed at your response. - `
+`W-what? You consider me your friend, and that I'm free to go?`
+`- The Pixie pats you on the head. - $(n)I told you you were a good being..."`
+`- You return the Elytra to Queen Mab; though uncertain of the consequences of this action, it is now in the hands of the Winter Court.`
+`Your life and freedom are yours once more... But after your stay with the pixie, you've come to embrace the presence of death.`
+`You accept the touch of the Fey, and leave your mortal life behind. `
+`You fly to the Frozen Retreat with your friend as the Winter Court's newest Soul Reaper. -`
+
+**Reward:** Pixie Wing Tiara
+
+- END OF CHAPTER 2 -
+ 
   
   
