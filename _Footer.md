@@ -188,3 +188,23 @@ Can't find your answers below?
 **Important Note:** This quest doesn't require you to actually make drapes.
 
 ***
+
+**Quest 10 - Start: Hnn? Hmmm...** (not manditory for main questline)
+
+`Cats live near villages; villagers often own cats to repel creepers.`
+`We should go pet one! Look at their cute nose.`
+`No, not the cat- the villager! You're so silly...`
+`They look adorable! - The pixie hugs the book with the image in it -`
+
+**Objective:** Pet(right click) a Villager.
+
+**Quest 10 - Complete: Abduction!** 
+
+`Can I keep one?`
+`They won't mind if we take one, there's plenty.`
+`We can make it a nice one-by-one pen and teach it a job!`
+`They'll be so happy.`
+ 
+**Important Note:** This quest doesn't require you to actually abduct a villager.
+
+***
