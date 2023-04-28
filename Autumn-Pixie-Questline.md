@@ -162,6 +162,36 @@ Can't find your answers below?
 
 ***
 
+**Quest 8 - Start: As You will See**
+
+`Can you craft a colour palate of dyes so everyone can start painting the trees in Autumn colours?`
+`You can just bring them to me, darling, and we can deliver them together!`
+
+`Autumn is the season of changes, and much like Spring embraces beginnings, Autumn welcomes endings.`
+`We make sure everybody has a good time and is well-prepared for when winter comes!`
+`The end may be scary, and that's why most mortals fear us Autumn Fey.`
+`But as you will see, darling, there is beauty near the end. `
+
+**Objective:** Go to the Eternal Fall biome in the Feywild Dimension. Obtain every color of dye.
+
+**Quest 8 - Complete: Destiny**
+
+`Those are some nice colours- you've got good taste!`
+`We can stay a bit longer and enjoy the sunset as the day ends.`
+`The Autumn Forest is lovely at night; lights and colours guide lost souls to our home.`
+`As a lost adventurer, I think you'd like to visit the Summer and Winter court too?`
+`I guessed as much... Can't stop those adventurer's impulses, can I?`
+`- The pixie laughs sadly. -`
+`But I must warn you that the other Courts arent as welcoming as Spring or Autumn.`
+`That's part of the reason I, uhm...`
+
+`Kinda stole you away from both the Summer and Winter Courts.`
+`Both would have claimed you as their own, and then send you to your inevitable demise...`
+`Perhaps I'm not able to stop you from going on your quest, but at least I can give you some nice memories-- a good home and good company...`
+
+***
+
+  
  
   
     
