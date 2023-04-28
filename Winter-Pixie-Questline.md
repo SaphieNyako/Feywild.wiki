@@ -61,4 +61,25 @@ Can't find your answers below?
 
 ***
 
+**Quest 3 - Start: Social Skills**
+
+`Mortal... - The pixie sighs. - You seem to have upset the undead, and they say I have bad social skills...`
+`Maybe if you looked less alive, they would tolerate you more.$(n)- The Pixie evaluates you for any vulnerable parts. -`
+`You'd prefer another way? Okay...`
+`Procure a Zombie's Head, and let's make you look more presentable...`
+
+**Objective:** Obtain a zombie with your new scythe.
+
+**Quest 3 - Complete: Queen of Winter**
+
+`As our new Soul Reaper, you'd better look the part. `
+`If you are of no value, Queen Mab will take your soul prematurely...- The pixie crafts you a mask with the new zombie head. -`
+`You look dreadful... Why can't you always look like this? I can almost tolerate your existence now...`
+
+**Reward:** Wither skeleton skull.
+
+
+***
+
+ 
    
