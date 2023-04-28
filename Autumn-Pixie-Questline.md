@@ -121,5 +121,25 @@ Can't find your answers below?
 
 ***
 
+**Quest 6 - Start: The Seasonal Courts**
+
+`Would you like to know more about the seasonal Courts?`
+`Oh, no need to visit a library; as an Autumn Pixie, I already know many of the Feywild's secrets, so I can tell you all about the Seasonal Courts myself.`
+`You may want to grab a book and quill to write all of this down!`
+
+**Objective:** Obtain a writable book.
+
+**Quest 6 - Complete: Eternal Falls**
+
+`Our Court isn't concerned with the power struggle of the other courts.`
+`We care more about a good home and preparing for when winter is coming.`
+`We also give those close to death a nice passing and good memories, before leaving them to the cold slumber of Winter.`
+
+`Unlike the other Fey Courts, the throne of the Autumn Court is a vacant one, though we do have a sovereign of sorts, Ashe- the Elder Ent: the oldest of the Tree Ents.`
+`We honor him, since no Autumn Fey is foolish enough to take on the mantle of the Autumn Ruler!`
+
+***
+
+
   
     
