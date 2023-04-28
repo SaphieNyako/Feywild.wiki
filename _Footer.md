@@ -65,6 +65,8 @@ Can't find your answers below?
 `...Maybe we should've taught it how to land; it's broken now... `
 `Luckily, I captured the spirits of all the sheep you brutally murdered before they where taken by the Winter Court`
 `Now we can play with our fluffy friends from the sky whenever we want!`
+
+**Reward:** Not yet implemented.
  
 ***
 
@@ -88,6 +90,8 @@ Can't find your answers below?
 `Lets eat it quickly before Prince Oberon finds out!`
 `- The tiny pixie plunges her face inside of the cake! - `
 `Phew- I'm stuffed; think I might explode! Huff, puff... Got any more?`
+
+**Reward:** Spring tree saplings(3).
 
 ***
 
@@ -230,7 +234,7 @@ Can't find your answers below?
 `We should try find one of these frogs - The pixie holds the book to your face so you can see the image. -`
 `Slimy, yet cute!`
 
-**Objective:** Pet(right click) a Turtle.
+**Objective:** Pet(right click) a frog.
 
 **Quest 12 - Complete: Firefly**
 
@@ -243,3 +247,27 @@ Can't find your answers below?
 `- You and the pixie listen to the beautiful croaking concert. -`
 
 ***
+
+**Quest 13 - Start: Kitsune** (not manditory for main questline)
+
+`These look like some of the creatures we have in the Feywild too.`
+`A Fox! I always wanted to pet one, but the Autumn Pixies would never let me near one.`
+`They warned me that some can change shape and that they're cunning tricksters!`
+`That they're too 'dangerous' and they don't want to deal with retrieving my soul.`
+`As if I had one!`
+
+**Objective:** Pet(right click) a Fox.",
+
+**Quest 13 - Complete: Tricky**
+
+`- It took a wild chase, but you were able to pet one of the foxes. -`
+`Huff, puff... Okay, the Autumn Pixies where right- they're very tricky!`
+`Whenever we visit the Eternal Falls, we should try again.`
+`High five, adventurer!`
+`- The pixie raises her hand, but then drops it in exhuastion as she tries to catch her breath. -`
+`What do you mean, I have wings? Flying's exuasting too!`
+
+**Reward:** Not yet implemented
+ 
+***
+
