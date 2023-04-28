@@ -159,5 +159,21 @@ Can't find your answers below?
 
 ***
 
- 
+**Quest 8 - Start: A Comfy Resting Place**
+
+`...Pretty self-explanatory. Find the ender eyes, open the End Portal...`
+`You're right-- it's too much work. Maybe we should go back to your comfortable grave...`
+
+**Objective:** Obtain 12 Ender Eyes.
+
+**Quest 8 - Complete: Completed Collection**
+
+`Well, that's twelve...`
+`- The pixie rests on your head, her arms and legs dangling on the side. -`
+`You are my final resting place, mortal. Let's look for a place to have our last meal... My treat...`
+
+***
+
+
+  
   
