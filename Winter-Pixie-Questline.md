@@ -20,3 +20,26 @@ Can't find your answers below?
 `There; I can make another, if you bring me another Pixie Orb...`
 
 ***
+
+**Quest 1 - Start: Into the Arms of Winter**
+
+`Greetings, mortal... Your arrival is as expected.`
+`– The pixie speaks in a monotone, with barely any inflection in her voice. –`
+`Meaning...? Eventually you would end up in the arms of Winter anyways, as it's inevitable.`
+`Now that you've stated your name, your soul belongs to us...`
+`If you don't want us to collect your soul at this moment in time, then you should prove your worth to us.`
+`I wouldn't want to overload your severely lacking mortal brain, so a simple task will suffice.`
+`How about you provide us some zombie flesh; eight should do.`
+
+**Objective:** Obtain rotten flesh(8).
+
+**Quest 1 - Complete: Silver Linings**
+
+`You seem rather efficient at collecting these... Maybe I can assign you with a purpose after all.`
+`Wasn't I clear...? Your soul belongs to us... and so you either provide us with more, or we collect yours...`
+`But were you to find an early demise, I could be your friend on the other side.`
+`Everything has a silver lining...`
+
+***
+
+ 
