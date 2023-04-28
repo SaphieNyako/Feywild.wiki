@@ -211,7 +211,22 @@ Can't find your answers below?
 
 ***
 
-  
+**Quest 10 - Start: Avoiding Destiny**
+
+`Why don't we stay at home and postpone our visit to the Winter Court?`
+
+**Objective:** You are temped to go to the Frozen Retreat even if it´s against your pixie´s wishes...
+
+**Quest 10 - Complete: Queen Mab**
+
+`Oh, darling... Why did you have to come here? Queen Mab will send her reapers after us.`
+`Like the Summer Court, they also wish to claim The Elytra as their own.`
+`Either way, new Seasonal Wars will start... More battles over dominance.`
+`Let's go home; our dog's waiting for us! I'll make you some hot cocoa when we're home!`
+
+***
+
+   
   
  
   
