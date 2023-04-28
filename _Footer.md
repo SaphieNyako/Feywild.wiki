@@ -90,3 +90,20 @@ Can't find your answers below?
 
 ***
 
+**Quest 5 - Start: Sprouting a New Friendship**
+
+`I can't believe you ate both cakes! Now we don't have an offering for Prince Oberon`
+`Maybe if we grow some Spring Tree Saplings, he'll be pleased with us!`
+`It'll also make me feel more at home!`
+
+**Objective:** Grow a spring tree sapling to a tree while the pixie is nearby.
+
+**Quest 5 - Complete: Sprouting a New Friendship**
+
+`Wow-- they look amazing! You're the best! - The little pixie hugs you. - `
+`Thanks for being my friend! `
+
+- End of Chapter 1 -
+
+***
+
