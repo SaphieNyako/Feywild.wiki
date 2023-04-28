@@ -89,6 +89,28 @@ Reward: A honey comb. Real reward not yet implemented.
 
 ***
 
+**Quest 4 - Start: Not So Useless**
 
+`Maybe you're not so useless after all!`
+`The Summer Court is constantly under attack by a group of raiders, who hunt down our kind to grind us into dust-- or worse, steal our sacred honey!`
+`We, and by we I mean you of course, should take down those Pillagers!`
+`Then, with you as my Champion, we can share our victory with the Queen, and I will be forever in her favour! - The pixie is pleased with her own genius plan. - `
+`Perfect! So... Why are you still standing here? Go! Now!`
+
+**Objective:** Kill(last hit) 8 Pillagers.
+
+**Quest 4 - Complete: My Very Own**
+
+`You actually did it! - The pixie restrains herself from embracing you. -`
+`Ahem; you did an admirable job, and I hope you will continue to slaughter my enemies as my very own champion!`
+`– She circles happily around you. –`
+
+`- Queen Titania is pleased with your offerings and victory for the Golden Seelie Court; as their new champion, you are presented with a special reward! -`
+
+**Reward:** Summoning Scroll Bee Knight
+
+***
+
+ 
  
   
