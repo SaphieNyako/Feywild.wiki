@@ -144,3 +144,20 @@ Can't find your answers below?
 `Are you okay, adventurer? Did you see how angry he got, though! His face turned all red!`
  
 ***
+
+**Quest 8 - Start: Feywild Lexicon**
+
+`Did you find any information yet?`
+`Meh- I'm so bored! Aren't there any fun picture books here?`
+`- The pixie starts digging through a pile of books. -`
+`'Botania'...flowers? Looks complicated.'Create'... Create what? Ooh-- this one has pictures of all kinds of animals!`
+`- The little pixie happily starts looking into the book. -`
+
+**Objective:** Get the feywild lexicon.
+
+**Quest 8 - Complete: Mystical World**
+
+`I think we'd better go; the librarian looks very angry at us! We made a mess of his books, asked all kinds of questions, and why did you have to ring that bell so often?`
+`Oh, and I took this fun book! Look at all the weird animals!`
+ 
+***
