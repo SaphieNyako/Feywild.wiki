@@ -313,7 +313,7 @@ Can't find your answers below?
 
 ***
 
-**Quest 16 - Start: Dandelion Race**
+**Quest 15 - Start: Dandelion Race**
 
 `Let's do a race to see who can pop the Dandelion fluff the fastest!`
 `Loser has to play with the other all night long!`
@@ -321,7 +321,7 @@ Can't find your answers below?
 
 **Objective:** Destroy the top of a giant Dandelion flower 5 times.
 
-**Quest 16 - Complete: Best Time Ever!**
+**Quest 15 - Complete: Best Time Ever!**
 
 `Huff, puff... you cheated! Hmph! `
 
