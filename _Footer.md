@@ -400,12 +400,12 @@ Can't find your answers below?
 
 **Objective:** Go to the Frozen Retreat biome in the Feywild dimension. Obtain a carved pumpkin(1) and snow blocks(2).
 
+**Important Note:** This quest doesn't require you to build a snowman.
+
 **Quest 18 - Complete: Stay With Me?**
 
 `- The Winter Fey keep the souls of the dead at bay while you make snow fairies and have another snow fight. The snowman you build is granted a soul and you could've played with them forever. Did you? As you keep staying in the Frozen Retreat, you feel something tugging at you... Destiny? Purpose? -`
 `- What is the Shadow Court? Shouldn't you do something about it? You once knew who you were meant to be... a hero? But this is so much fun! And yet... -`
-
-
 `You want to know more about the Shadow Court? Go back to the library and see if the librarian knows anything about them?`
 `But why-- aren't you having fun? Don't you want to keep playing with me?`
 
