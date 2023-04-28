@@ -122,3 +122,24 @@ Can't find your answers below?
  
 ***
 
+**Quest 6 - Start: A New Mission**
+
+`Reaper! Something wonderful has happened...`
+`The Shadow Court has returned, and their Endermen have stolen The Elytra!`
+`...Oh, you're confused? Fine, I'll explain... - The pixie takes a cold, deep breath. - `
+
+`...Nah, it's too long of a story. Let's find a Librarian.`
+
+**Objective:** Find the Library structure in the overworld.
+
+**Quest 6 - Complete: The Other Route**
+
+`Now that we're here, I guess I owe you a explanation...`
+`Had the Summer Court claimed you before I did, you would have become their Champion, fending off terrible monsters on their decree...`
+`I know... Terribly inconvenient, right? Luckily, we beat them to it.`
+`Queen Mab is willing to return your soul, if we can claim The Elytra for the Winter Court.`
+`Seems like you're fulfilling your destiny after all...`
+
+***
+
+  
