@@ -142,4 +142,22 @@ Can't find your answers below?
 
 ***
 
+**Quest 7 - Start: Are you Pondering...?**
+
+`Any information?`
+`I haven't been successful either... - The pixie starts skimming through a pile of books. -`
+`'Antique Atlas'... So dusty. 'Dragon Mounts'... are an efficient way to meet an early demise.`
+`'Creatures and Beasts'... What separates one from the other...?`
+`- The pixie ponders for a moment before sighing. -`
+
+**Objective:** Obtain a book(this is a replacement for an item that is not yet implemented).
+
+**Quest 7 - Complete: A Comfy Resting Place**
+
+`...Pretty self-explanatory. Find the ender eyes, open the End Portal...`
+`You're right-- it's too much work. Maybe we should go back to your comfortable grave...`
+
+***
+
+ 
   
