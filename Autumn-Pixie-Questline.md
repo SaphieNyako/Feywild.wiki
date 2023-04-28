@@ -103,4 +103,23 @@ Can't find your answers below?
 
 ***
 
+**Quest 5 - Start: Homeland**
+
+`How are you today, darling?`
+`Do you want to do something for me, to help make me feel more at home?`
+`Aren't you the sweetest; let me think...! No, all I need is right here!`
+`But if you would like, you can grow some Autumn Tree Saplings from my homeland.`
+
+**Objective:** Grow a autumn tree sapling into a tree while the pixie is nearby.
+
+**Quest 5 - Complete: The Feywild**
+
+`Oh wow... It's almost like my home- the Eternal Falls.`
+`That is the home of the Autumn Court, yes.`
+`Yes, of course; each season has its own court!`
+`Why do you think the seasons change here? It's because the Fey fight for dominion over the Feywild!`
+
+***
+
+  
     
