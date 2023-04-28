@@ -85,7 +85,7 @@ Can't find your answers below?
 `These will be perfect offerings for our Queen.`
 `We're always in need of steeds for our Knights!`
 
-Reward: A honey comb. Real reward not yet implemented.
+**Reward:** A honey comb. Real reward not yet implemented.
 
 ***
 
