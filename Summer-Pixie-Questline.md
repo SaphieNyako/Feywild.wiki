@@ -11,7 +11,10 @@ Can't find your answers below?
 
 **Objective: **Gift your pixie a pixie orb.
 
+**Important Note:** Capture a wild pixie with an eye of ender, by right clicking it. You can't capture your own or another players pixie.
+
 **Repeatable Quest - Complete: Pixie Orb**
 
 `Here's your ticket into the Feywild. Don't lose it, or you owe me another Pixie Orb!`
  
+***
