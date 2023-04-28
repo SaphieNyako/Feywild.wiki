@@ -78,4 +78,29 @@ Can't find your answers below?
 
 ***
 
-   
+**Quest 4 - Name Tags**
+
+`Poor dog; they seem famished!`
+`You should take good care of 'dog' or the Winter Court will claim them.`
+`Maybe you can cook them some dog food?" `
+`I think they like cooked beef.`
+
+`Dog! Doggie! Come here! `
+`Darling, made you some food!`
+`Aww look- they like it!`
+`...We can't keep calling them 'dog'-- they need a proper name!`
+`Don't worry- you'll never know their real name, so it's fine`
+
+**Objective:** Obtain a name tag and obtain a stack of cooked beef(2).
+
+**Quest 4 - Complete: What's in a Name**
+
+`That's a lovely name!`
+`Would you like to know my name too? I can be anything you like, darling.`
+`Where I'm from, knowing someone's name is like having power over that being.`
+`Ah- you gave me your name?`
+`- The pixie gives you a knowing smile. -`
+
+***
+
+    
