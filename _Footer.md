@@ -13,6 +13,10 @@ Can't find your answers below?
 
 **Objective:** Gift your pixie a pixie orb.
 
+**Important Note:** Capture a wild pixie with an eye of ender, by right clicking it. You can't capture your own or another players pixie.
+
+**Important Note:** If you right click with the pixie orb you will release a botania pixie. So be careful!
+
 **Repeatable Quest - Complete: Pixie Orb**
 
 `If you need any more of them, just bring me another Pixie Orb!`
