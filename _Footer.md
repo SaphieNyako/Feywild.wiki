@@ -348,3 +348,33 @@ Can't find your answers below?
 `No-no-no, it's for Prince Oberon. I'll make sure he will receive our offering!`
 `- When the pixie returns, she has some honey on her cheeks. - `
 `Welp- we're wanted Honey Thieves now!`
+
+***
+
+**Quest 17 - Start: Eternal Falls**
+
+`The Autumn Court can be really fun!`
+`You can fly though all the coloured leaves! Play in the rain! Play tag with Shroomlings!`
+`Oh- and they have delicious mushroom stew!`
+`Let's find one of their forests.`
+
+`If we plan on visiting the Autumn Court, we should also prepare a home-cooked meal! `
+`They're very keen on those traditions!`
+`So- can you cook? We should make something special... Something they never had... something typically human!`
+`A Hamburger?`
+`That sounds weird; are you sure it'll do?`
+`You know how to create the best Hamburger in the Feywild?`
+`I'm convinced-- I want one too!!`
+
+`Now we can safely visit the Autumn Court!`
+
+**Objective:** Go to the Eternal Fall biome in the Feywild dimension. Obtain cooked beef(1) and bread(1).
+
+**Quest 17 - Complete: Eternal Fun**
+
+`When you arrive at the Eternal Falls, you are greeted by a few Autumn Pixies and a friendly Shroomling.`
+`- You enjoy your time with the Pixie in the Autumn Court. It felt like days of chasing Shroomlings, dancing in the rain and running through leaves.`
+`- As you're about to forget the time and everything that was once important, you remember: all good things must come to an end. -`
+`-The pixie notices the change in your demeanor. -`
+`Are you bored? Maybe it's time we move on; let's go see the Winter Fey!`
+ 
