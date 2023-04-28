@@ -42,4 +42,23 @@ Can't find your answers below?
 
 ***
 
- 
+**Quest 2 - Start: Initiation**
+
+`Now that your soul has been initiated into the Winter Court, we should celebrate... By crafting a Winter Reaper's Scythe, you can locate and collect more lost souls. Every Soul Reaper has one...`
+
+**Objective:** Obtain a Winter's Reaper Scythe.
+
+**Important Note:** The scythe can be crafted with an Fey Altar. You can find the recipe in the Feywild Lexicon. 
+
+**Quest 2 - Complete: Hurray**
+
+`You made one... Hurray. `
+`– The pixie makes a rather deadpan cheer as she throws grave dust in the air; it slowly dwindles around you. –`
+`Oh, mortal... You shouldn't be so fearful... `
+`– The pixie pats you on the head. – There there, you have done well. `
+`Your soul is safe with me... as long as you provide, of course.`
+`I don't want you to be the next grave dust we celebrate an initiation with...`
+
+***
+
+   
