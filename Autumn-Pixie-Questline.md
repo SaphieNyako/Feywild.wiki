@@ -226,7 +226,30 @@ Can't find your answers below?
 
 ***
 
-   
+**Quest 11 - Start: The End?**
+
+`I realise now that I can't stop you from going out on your quest...`
+`I hoped the allure of home cooked meals would keep you safe here with me... but that was naive of me.`
+`If you want to go, and find The Elytra... go ahead; just know I will support you, darling.`
+
+**Objective:** Obtain the Elytra...
+
+**Quest 11 - Complete: Endings**
+
+`You found it! You found it...`
+`It's up to you which Court to grant the mantle to.`
+`No, darling-- I won't take it; I have no desire for such power.`
+`Let's go home one last time? Please...`
+
+`- You and your pixie friend return to the warmth of your home. -`
+
+`- An assassin from another court came that night. The Autumn Pixie embraces you with the touch of the Fey.`
+`You accept the sensation- warm and comfortable... your last breath leaves your mortal body.`
+`You become one of the fey and leave your adventurous life behind; it was good and full of memories.`
+`'Don't worry,' the Fey says, 'your canine friend will be there too; after all, they tried to protect you... loyal 'till the end!'-`
+
+- END OF CHAPTER 2 -
+    
   
  
   
