@@ -140,6 +140,28 @@ Can't find your answers below?
 
 ***
 
+**Quest 7 - Start: Blossoming Wealds**
 
+`The Ruler of the Spring Court is Prince Oberon ,a young and charismatic fey.`
+`He and Queen Titania are lovers for a reason, you know!`
+ `-The pixie winks at you. -`
+
+`I still need to deliver an offering of dyes to the Blight Lord-- to help colour the trees, of course!`
+`We could visit the Blossoming Wealds; it's a wonderful sea of colours!`
+`Would you be a sweetie and gather a variety of flowers when we arrive there?`
+
+**Objective:** Go to the Blossoming Wealds biome in the Feywild Dimension. Gather a stack of one type of flower(9).
+
+**Quest 7 - Complete: The Beginning**
+
+`Spring represents new beginnings - often a rebirth, even.`
+`That's why most of the Spring Fey are a depiction of innocence and youthfulness.`
+
+`Spring is also the season of fertility where in desires run rampart, and inhibition and restraint are considered an insult.`
+`What do you say-- would you like to stay a bit longer? ...Aww, don't blush!`
+
+***
+
+ 
   
     
