@@ -172,7 +172,30 @@ Can't find your answers below?
 
 ***
 
+**Quest 8 - Start: Gotta Catch 'Em All!**
 
+`So most of the Shadow Court were sealed on the other side of the End Portal.`
+`Its eyes were taken out and scattered across the world...`
+`The Endermen took The Elytra to one of their Cities, so to retrieve it we have to obtain enough Eyes of Ender to reopen the portal to The End.`
+`Hmph- sounds easy enough!`
+
+**Objective:** Obtain 12 Ender Eyes.
+
+**Quest 8 - Complete: A Feast!**
+
+`We did it-- All twelve of them! Whew- I'm beat...`
+`- The pixie rests on your head, her arms and legs dangling on the side. - `
+`Let's find the nearest village! And order the biggest meal! My treat! ...Why are you looking at me like that? Stop it! I just wanted to show you my gratitude!`
+`Besides, we've been through so much together...`
+`Would you stop it! Just accept my generosity! Hmph!`
+`- At the nearest village, you and your pixie enjoy a delightful meal. -`
+`Ahhh, I'm stuffed!`
+`Are you ready to face our final destination? Let's go through the End Portal and face whatever's on the other side!`
+
+***
+
+
+ 
   
  
  
