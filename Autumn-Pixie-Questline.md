@@ -45,4 +45,20 @@ Can't find your answers below?
   
 ***
 
+**Quest 2 - Start: Home Sweet Home**
+
+`Every home needs good home-cooked meals!`
+`So- let's make some preparations, shall we?`
+`Can't receive guests if you can't prepare a proper meal, after all!`
+`First, we need to crafta Smoker and a Cauldron; don't you agree, darling?`
+
+**Objective:** Obtain a smoker and a cauldron.
+
+**Quest 3 - Complete: First Meal**
+
+`Wonderful-- and you got that so fast! A good cook is defined by their tools, you know!`
+`Goodness- we're all prepared! Maybe I can get you one of those cute aprons! Let me cook our first meal, sweetie. You rest; you've been working so hard!`
+
+***
+
   
