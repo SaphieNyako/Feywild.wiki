@@ -209,7 +209,7 @@ Can't find your answers below?
 
 ***
 
-**Quest 11 - Start: A Turtle's Secret**
+**Quest 11 - Start: A Turtle's Secret** (not manditory for main questline)
 
 `A turtle! Why do they have a shell? Oh-- are they hiding treasures in there!?`
 `Oooh, we're gonna be rich! You pet one, and I'll take its treasure!`
