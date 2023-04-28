@@ -1,5 +1,9 @@
 Go to our discord for help! https://discord.gg/qvXY85dWDV
 
+
+***
+
+
 **Quest 1 - Start: Let's Go on an Adventure!** 
 
 `I can't believe I found an adventurer!`
@@ -22,3 +26,5 @@ Go to our discord for help! https://discord.gg/qvXY85dWDV
 `- The tiny pixie pushes you fowards. -`
 `We need to fill it with loads and loads of treasure!`
  
+
+***
