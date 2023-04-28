@@ -161,3 +161,30 @@ Can't find your answers below?
 `Oh, and I took this fun book! Look at all the weird animals!`
  
 ***
+
+**Quest 9 - Start: La Llama Land** (not manditory for main questline)
+
+`I wanna pet every animal that's in this book! `
+`Like for real!`
+`What? Petting all the animals in the world would take too long?`
+`- The little pixie pouts. -`
+`Fine! Let's see... I've already seen most of the barn animals, cows, chickens, pigs and our flying sheep friends.`
+`A horse... no, a donkey... Oh- this one looks funny. A La..lama! Llama? Lalallama~!`
+
+**Objective:** Pet(right click) a Llama.
+
+**Quest 9 - Complete: A Way of Saying Thank You**
+
+`- After petting the Llama, the little pixie wipes her face. `
+`Is that their way of saying they like me?`
+`...It depends on their tone? Okay then!`
+`- The pixie spits in your face! -`
+`Ack-- why are you angry!? Was it in the wrong tone?`
+
+`The book says people drape them with different kinds of coloured carpets.`
+`We should collect one with every colour drape!`
+`...After we've petted more animals.`
+
+**Important Note:** This quest doesn't require you to actually make drapes.
+
+***
