@@ -378,3 +378,37 @@ Can't find your answers below?
 `-The pixie notices the change in your demeanor. -`
 `Are you bored? Maybe it's time we move on; let's go see the Winter Fey!`
  
+***
+
+**Quest 18 - Start: The Shadow Court**
+
+`Something feels amiss. The Winter Fey are restless, let me find out whats going on!`
+`- The little pixie vanishes, and comes back after a short while in a small panic. -`
+`Oh no-- something terrible's happened!`
+`The Elytra has been stolen from the Summer Court!`
+`It's a ceremonial relic representing the dominant Court; the Summer Court's been in possession of it for... `
+`- the pixie thinks deeply – a very long time!`
+`An Enderman from the Shadow Court stole it!`
+`I thought the shadow court was a fairy tale. Made up to scare misbehaving spring Pixies!`
+`They're real after all? That's so scary! - The pixie shivers. -`
+`The Summer Court will do everything to get it back, and I bet the Winter Courtwill want to claim it as their own too!`
+
+`-You're hit by a tiny snowball. - Ehehee, stop being so serious!`
+`Who cares about the Winter and Summer Courts' problems right now?`
+`W-what!? If I keep playing, a enderman will come get me? That's not funny- hmph!`
+`Can we at least make a snowman before we go? 'Do you want to--' - You hit the pixie square in the face with a snowball before she can finish that sentence. -`
+
+**Objective:** Go to the Frozen Retreat biome in the Feywild dimension. Obtain a carved pumpkin(1) and snow blocks(2).
+
+**Quest 18 - Complete: Stay With Me?**
+
+`- The Winter Fey keep the souls of the dead at bay while you make snow fairies and have another snow fight. The snowman you build is granted a soul and you could've played with them forever. Did you? As you keep staying in the Frozen Retreat, you feel something tugging at you... Destiny? Purpose? -`
+`- What is the Shadow Court? Shouldn't you do something about it? You once knew who you were meant to be... a hero? But this is so much fun! And yet... -`
+
+
+`You want to know more about the Shadow Court? Go back to the library and see if the librarian knows anything about them?`
+`But why-- aren't you having fun? Don't you want to keep playing with me?`
+
+***
+
+  
