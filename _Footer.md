@@ -411,4 +411,31 @@ Can't find your answers below?
 
 ***
 
+**Quest 19 - Start: Stay With Me?**
+
+`- The Winter Fey keep the souls of the dead at bay while you make snow fairies and have another snow fight. The snowman you build is granted a soul and you could've played with them forever. Did you? As you keep staying in the Frozen Retreat, you feel something tugging at you... Destiny? Purpose? -`
+`- What is the Shadow Court? Shouldn't you do something about it? You once knew who you were meant to be... a hero? But this is so much fun! And yet... -`
+
+
+`You want to know more about the Shadow Court?`
+`But why-- aren't you having fun? Don't you want to keep playing with me?`
+
+**Objective:** Obtain an elytra.
+
+**Quest 19 - Complete: The End?**
+
+`We found an Elytra! We're going to be so rich!!`
+`I had so much fun with you, adventurer! Did you have fun with me too? I'm so happy!`
+`I could play with you forever!`
+
+`-You and your pixie friend return home, loaded with treasures you found from the End City.`
+`You wonder why she said those words in the way she did... You think nothing of it and go back to sleep.-`
+`- Later that night, the little pixie comes to whisper something into your ear.`
+`Her name... no mortal should ever hear her name!`
+`You feel your worries fade away as you finally embrace the touch of the Fey... a gift from your friend.`
+`You become one of the Fey and join their Realm to forever play in the Blossoming Wealds as the last breath leaves your body. -`
+`- You had the best time ever! `
+
+-END OF CHAPTER 2
+
   
