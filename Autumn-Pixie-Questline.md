@@ -61,4 +61,21 @@ Can't find your answers below?
 
 ***
 
-  
+**Quest 3 - A Loyal Friend**
+
+`Isn't our home coming along nicely!`
+`I wish you wouldn't go on your adventures alone; if you bring me along, I will always protect you.`
+`But our home also needs a cute pet. How about a dog? `
+`They are very loyal creatures, you know!`
+
+**Objective:** Tame a wolf.
+
+**Quest 3 - Complete: Adorable!**
+
+`Aww, it's adorable!`
+`Hey, dog! You'd better keep my darling safe!`
+`Maybe we can make them a small doggie pen? I'll leave the decorations to you!`
+
+***
+
+   
