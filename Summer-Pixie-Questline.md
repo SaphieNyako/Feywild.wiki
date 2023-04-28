@@ -154,6 +154,25 @@ Can't find your answers below?
 
 ***
 
+**Quest 7 - Start: Mildly Concerning**
+
+`Did you find any information on the Shadow Court?`
+`What are you standing around for, then-- go look! We need to succeed or Queen Titania will have our heads!`
+`- The pixie starts digging through a pile of books. -`
+`'Productive Bees!'...This could be useful, but not what we're here for! 'Making Farming a Delight'... Really. 'The Mystical Arts of Agriculture'... Ugh-- this must be the Spring or Autumn Pixie section! Blegh.`
+
+**Objective:** Obtain a book(this is a replacement for an item that is not yet implemented).
+
+**Quest 7 - Complete: The Shadow Court**
+
+`So most of the Shadow Court were sealed on the other side of the End Portal.`
+`Its eyes were taken out and scattered across the world...`
+`The Endermen took The Elytra to one of their Cities, so to retrieve it we have to obtain enough Eyes of Ender to reopen the portal to The End.`
+`Hmph- sounds easy enough!`
+
+***
+
+
   
  
  
