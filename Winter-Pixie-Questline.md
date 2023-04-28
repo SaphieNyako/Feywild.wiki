@@ -103,3 +103,22 @@ Can't find your answers below?
 
 **Reward:** Totem of Undying.
    
+***
+
+**Quest 5 - Start: A Cold Embrace**
+
+`The mortal realm is too warm... I prefer the cold embrace of death.`
+
+`If it's not too inconvenient... could you grow some Winter Tree Saplings?`
+
+**Objective:** Grow a winter tree sapling into a tree while the pixie is nearby.
+
+**Quest 5 - Complete: Gratitude**
+
+`Thank you...- The pixie pats you on the head. -`
+`You are a good being... Someone should mention that more often.`
+
+- End of Chapter 1 -
+ 
+***
+
