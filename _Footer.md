@@ -66,3 +66,27 @@ Can't find your answers below?
 `Now we can play with our fluffy friends from the sky whenever we want!`
  
 ***
+
+**Quest 4 - Start: An Offering to Prince Oberon**
+
+`You want to know more about the different Courts?`
+`Well, you choose the best Court-- we're by far the most fun!`
+`Nothing like those arrogant Fey of the Summer Court who think they rule the Fey world!`
+`And the Winter Court's just scary...`
+`- The little pixie shivers. -`
+`Which reminds me: now that you bound your soul to the Spring Court, we should make an offering to Prince Oberon`
+`Maybe you can make some of those delicious human-made (2) cakes and bring them to me?`
+
+**Objective:**Gift the (2)cakes to your pixie by right clicking her with the items.
+
+**Quest 4 - Complete: An Offering to Me!**
+
+`What's that smell? What're you making?`
+`The cake for Prince Oberon`
+`No-no-no, this treasure is mine...!`
+`Lets eat it quickly before Prince Oberon finds out!`
+`- The tiny pixie plunges her face inside of the cake! - `
+`Phew- I'm stuffed; think I might explode! Huff, puff... Got any more?`
+
+***
+
