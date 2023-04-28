@@ -208,3 +208,19 @@ Can't find your answers below?
 **Important Note:** This quest doesn't require you to actually abduct a villager.
 
 ***
+
+**Quest 11 - Start: A Turtle's Secret**
+
+`A turtle! Why do they have a shell? Oh-- are they hiding treasures in there!?`
+`Oooh, we're gonna be rich! You pet one, and I'll take its treasure!`
+
+**Objective:** Pet(right click) a Turtle.
+
+**Quest 11 - Complete: Oops**
+
+`- The pixie has a disappointed look. -`
+`There wasn't any treasure at all...`
+
+`You didn't squash one of the eggs, did you? Then... what's that on your boots?`
+ 
+***
