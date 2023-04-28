@@ -174,6 +174,22 @@ Can't find your answers below?
 
 ***
 
+**Quest 9 - Start: Your Destiny?**
+ 
+`Your destiny awaits: you will face The End and your soul will be forever ours...`
+`But do not worry, I'll be your friend either way... I've grown quite fond of you, mortal. `
+`Ready to meet your demise? I'll be collecting your soul when it's time... See you on the other side...`
+`Oh, you will die-- I bet my name on it, mortal! It's your destiny...`
+
+**Objective:** Get the last hit killing the Ender Dragon.
+
+**Quest 9 - Complete: The End?**
+
+`Wait... you actually defeated it? ...Very well; as promised. `
+`- The pixie whispers her name to you. - Be kind to me, mortal.`
+`If we find the Elytra, your soul will be your own again...`
+
+***
 
   
   
