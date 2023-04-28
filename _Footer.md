@@ -126,3 +126,21 @@ Can't find your answers below?
 `- The pixie makes a small sigh. -`
 
 ***
+
+**Quest 7 - Start: Annoying Visitors**
+
+`Hey, look! Every time you ring that bell, the Librarian'll be summoned to this spot! That's so funny! You should ring it!`
+`I dare you!`
+`Again! Do it again!`
+`– The little pixie wipes a way a tear of laughter. -`
+
+`- Please be aware that ringing the bell too many times will make the Librarian call security. You have been warned!` 
+
+**Objective:** Ring the bell inside of the library.
+
+**Quest 7 - Start: Oops**
+
+`Ooops! - The little pixie can't stop laughing. -`
+`Are you okay, adventurer? Did you see how angry he got, though! His face turned all red!`
+ 
+***
