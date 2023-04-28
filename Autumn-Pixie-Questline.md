@@ -191,6 +191,27 @@ Can't find your answers below?
 
 ***
 
+**Quest 9 - Start: Queen Titania**
+
+`Summer is often associated with potentials, renewals and opportunities.`
+`Of course, they see themselves as the peak of the seasons; the strongest and everlasting.`
+`They are lost in their passions and their desire for power; they can be warm and protecting, but also dominant and destructive.`
+`There's a reason they are often compared with fire.`
+`Both pleasant and terrifying..."Titania holds the self-proclaimed title of the Fairy Queen- a title she claimed at the height of an everlasting war between Light and Darkness.`
+`Though intimidating, I know Queen Titania likes to indulge herself, so some Cookies would be a perfect gift for the leader of the Golden Court! Don't you agree, darling?`
+
+**Objective:** Go to the Golden Seelie Fields biome in the Feywild Dimension. Obtain a stack of cookies(8).
+
+**Quest 9 - Complete: Decisions, Decisions**
+
+`Truth be told, I'm not surprised that Queen Titania didn't accept our gift or our presence... recent events haven't favoured our arrival either.`
+`The Summer Court has been robbed of the Elytra,the mantle of the Seelie Court. `
+`They demanded that you retrieved it, as it was your destiny!`
+`I told them your destiny was in my hands and that it's up to you if you wanted to fulfill it or not...`
+
+***
+
+  
   
  
   
