@@ -224,3 +224,22 @@ Can't find your answers below?
 `You didn't squash one of the eggs, did you? Then... what's that on your boots?`
  
 ***
+
+**Quest 12 - Start: Slimy Yet Cute** (not manditory for main questline)
+
+`We should try find one of these frogs - The pixie holds the book to your face so you can see the image. -`
+`Slimy, yet cute!`
+
+**Objective:** Pet(right click) a Turtle.
+
+**Quest 12 - Complete: Firefly**
+
+`- While approuching the frogs, the little pixie was pulled in by an onlooking frog's tongue! -`
+`Phew... Thanks for saving me! So not cute!`
+`Do I look like a firefly to you?`
+`... - The pixie turns away from you angrily. -`
+
+`Oh- shh! Listen...! They're making a funny sounds; it's like music.`
+`- You and the pixie listen to the beautiful croaking concert. -`
+
+***
