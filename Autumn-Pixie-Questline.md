@@ -150,7 +150,7 @@ Can't find your answers below?
 `We could visit the Blossoming Wealds; it's a wonderful sea of colours!`
 `Would you be a sweetie and gather a variety of flowers when we arrive there?`
 
-**Objective:** Go to the Blossoming Wealds biome in the Feywild Dimension. Gather a stack of one type of flower(9).
+**Objective:** Go to the Blossoming Wealds biome in the Feywild Dimension. Gather the following flower: allium, azure bluet, blue orchid, cornflower, dandelion, lily of the valley, oxeye daisy, poppy, sunflower.
 
 **Quest 7 - Complete: The Beginning**
 
