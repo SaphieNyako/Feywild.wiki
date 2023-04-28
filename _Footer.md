@@ -96,7 +96,7 @@ Can't find your answers below?
 `Maybe if we grow some Spring Tree Saplings, he'll be pleased with us!`
 `It'll also make me feel more at home!`
 
-**Objective:** Grow a spring tree sapling to a tree while the pixie is nearby.
+**Objective:** Grow a spring tree sapling into a tree while the pixie is nearby.
 
 **Quest 5 - Complete: Sprouting a New Friendship**
 
