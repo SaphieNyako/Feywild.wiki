@@ -1,8 +1,6 @@
-Go to our discord for help! https://discord.gg/qvXY85dWDV
-
+**Go to our discord for help!** https://discord.gg/qvXY85dWDV
 
 ***
-
 
 **Quest 1 - Start: Let's Go on an Adventure!** 
 
@@ -26,5 +24,24 @@ Go to our discord for help! https://discord.gg/qvXY85dWDV
 `- The tiny pixie pushes you fowards. -`
 `We need to fill it with loads and loads of treasure!`
  
+***
 
+**Quest 2 - Start: Mortal Needs** 
+
+`Oh, you need a place to sleep during our adventures?`
+`You need wool for a bed? But we can sleep wherever we want... `
+`Look at all the space around us! Silly human needs!`
+`- The pixie giggles. -`
+
+`Let's stargaze tonight; maybe we'll see a shooting star!`
+
+**Objective:** Obtain a stack of white wool(3).
+**Important Note:** This has to be a stack of 3 not seperate items.
+
+**Quest 2 - Complete: Cotton Candy?**
+
+`What is that? A cloud? No wait- cotton candy!`
+`...It doesn't taste very sweet.`
+`Oh- it's a sheep? It's so fluffy!`
+ 
 ***
