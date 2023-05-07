@@ -1,3 +1,6 @@
+This info is for 1.19 only.
+1.16 is chapter 1 and doesn't contain all the new features introduced with chapter 2.
+
 Can't find your answers below?
 
 **Go to our discord for help!** https://discord.gg/qvXY85dWDV
