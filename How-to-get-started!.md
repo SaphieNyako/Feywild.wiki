@@ -44,7 +44,7 @@ If you give them a cookie they may give you fey dust.
 As these trees are created by fey magic their leaves will drop fey dust.
 
 ***
-Step Two: Craft a guide book
+**Step Two: Craft a guide book**
 
 **Option 1: Craft a guide book with a crafting table**
 This requires:
