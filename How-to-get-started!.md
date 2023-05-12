@@ -39,7 +39,7 @@ Winter pixies can only be found in biomes tagged as cold.
 Pixies love cookies, it heals them and wild pixies will follow you for a while. 
 If you give them a cookie they may give you fey dust.
 
-**Option 3: Find a Fey Tree. **
+**Option 3: Find a Fey Tree.**
 
 As these trees are created by fey magic their leaves will drop fey dust.
 
