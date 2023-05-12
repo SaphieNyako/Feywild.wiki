@@ -16,25 +16,26 @@
 ***
 
 **Step one: Obtain Fey dust**
-Option 1: Find a pixie and kill it.
+
+**Option 1: Find a pixie and kill it.**
 
 Pixies can be found in the overworld. 
 Summer pixies can only be found in biomes tagged as hot.
 Winter pixies can only be found in biomes tagged as cold. 
 
-Option 2: Give a pixie some cookies.
+**Option 2: Give a pixie some cookies.**
 
 Pixies love cookies, it heals them and wild pixies will follow you for a while. 
 If you give them a cookie they may give you fey dust.
 
-Option 3: Find a Fey Tree. 
+**Option 3: Find a Fey Tree. **
 
 As these trees are created by fey magic their leaves will drop fey dust.
 
 ***
 **Step two: Find a mandrake seed**
 
-Find a Fey tree. 
+**Find a Fey tree. **
 The leaves of these tree often hold the seeds of a mandrake. 
 
 ***
