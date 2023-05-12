@@ -170,7 +170,8 @@ You can find in your guide book how to better handle your Fey.
 When you summoned a pixie you will also recieve an empty summoning scroll. 
 You can put your pixie back into the scroll by left clicking them with the empty summoning scroll. 
 
-Once summoned right click the pixie with a empty hand. 
+Once summoned right click the pixie with a empty hand.
+ 
 **You can now start your questline!**
 
 The questline is unique to each of the seasonal pixies.
