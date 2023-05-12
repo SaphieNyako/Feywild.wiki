@@ -158,5 +158,40 @@ Items can be taken out by Shift-Right clicking with an empty hand or destroying 
 
 ***
 
+**Step Eight: Summon Your Pixie and start the quest**
+
+You can now summon your pixie by right clicking with the summoning scroll. 
+The pixie will follow or stay in place by shift right clicking. 
+
+You can find in your guide book how to better handle your Fey. 
+
+When you summoned a pixie you will also recieve an empty summoning scroll. 
+You can put your pixie back into the scroll by left clicking them with the empty summoning scroll. 
+
+Once summoned right click the pixie with a empty hand. 
+**You can now start your questline!**
+
+The questline is unique to each of the seasonal pixies.
+
+***
+
+**Step Nine: Obtain a Feywild Teleportation Orb**
+
+After doing a few quest the pixie will offer you to make a Feywild Teleportation Orb. 
+Once obtained you can teleport to the Feywild.
+
+(The Feywild dimension is still a work in progress)
+
+***
+**Step Ten: Obtain Fey ore/gems**
+
+To summon other Fey you will need Fey gems. 
+These can be obtained from Fey Ores found in the Feywild Dimension. 
+
+But be carefull not all denizens of the Feywild are friendly. 
+
+***
+
+Have fun and see you in the Feywild!
 
 
