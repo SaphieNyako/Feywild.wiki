@@ -1,5 +1,16 @@
 **How to get started with Feywild?**
 
+With the Feywild mod you can summon all different kinds of Fey. 
+Fey are the denizens of the Feywild. 
+Pixies, Shroomlings, Mandragora and Tree ents can be summoned.
+All have different abilities. 
+
+To do this you require a summoning scroll containing a fey. 
+
+You start with a Pixie summoning scroll of a specific Seasonal Court. 
+The pixie will have a whole questline. 
+This is mostly for fun but it does give you a special item when completing. 
+
 ***
 
 **To make your first summoning scroll you require:**
@@ -33,13 +44,30 @@ If you give them a cookie they may give you fey dust.
 As these trees are created by fey magic their leaves will drop fey dust.
 
 ***
-**Step two: Find a mandrake seed**
+Step Two: Craft a guide book
+
+**Option 1: Craft a guide book with a crafting table**
+This requires:
+1. A book
+2. Fey dust
+
+**Option 2: Find a library**
+A library can be found in a Plains biome.
+There are not rare, but the more biomes are added with a modpack, the harder they are to find. 
+
+The librarian hold all kinds of books depending on what mods are installed. 
+(If you are missing some let us know!)
+
+On of the books is the Feywild Lexicon
+
+***
+**Step Three: Find a mandrake seed**
 
 **Find a Fey tree. **
 The leaves of these tree often hold the seeds of a mandrake. 
 
 ***
-**Step Three: Plant and grow a mandrake**
+**Step Four: Plant and grow a mandrake**
 
 You can plant the mandrake seed in farmland. 
 Growing them requires bonemeal. 
@@ -48,7 +76,7 @@ Ones grown you can pull them out.
 
 ***
 
-**Step Four: Make a summoning scroll**
+**Step Five: Make a summoning scroll**
   
 **To make your first summoning scroll you require:**
 1. Paper
@@ -64,3 +92,5 @@ Ones grown you can pull them out.
 This can be crafted in any crafting table. 
 
 ***
+
+Step Six: Find or Craft a Fey Altar
