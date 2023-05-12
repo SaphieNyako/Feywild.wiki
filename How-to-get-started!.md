@@ -1,5 +1,7 @@
 **How to get started with Feywild?**
 
+(This info is for 1.19 only. 1.16 is chapter 1 and doesn't contain all the new features introduced with chapter 2.)
+
 With the Feywild mod you can summon all different kinds of Fey. 
 Fey are the denizens of the Feywild. 
 Pixies, Shroomlings, Mandragora and Tree ents can be summoned.
@@ -194,4 +196,8 @@ But be carefull not all denizens of the Feywild are friendly.
 
 Have fun and see you in the Feywild!
 
+This info is for 1.19 only. 1.16 is chapter 1 and doesn't contain all the new features introduced with chapter 2.
 
+Can't find your answers?
+
+Go to our discord for help! https://discord.gg/qvXY85dWDV
