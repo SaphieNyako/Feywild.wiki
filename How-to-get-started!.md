@@ -13,6 +13,8 @@ This is mostly for fun but it does give you a special item when completing.
 
 ***
 
+Feywild has JEI integration so any recipe can be found with JEI. 
+
 **To make your first summoning scroll you require:**
 1. Paper
 2. a feather
@@ -94,4 +96,27 @@ This can be crafted in any crafting table.
 
 ***
 
-Step Six: Find or Craft a Fey Altar
+**Step Six: Find or Craft a Fey Altar**
+
+The Fey Altars are statues of an Arch Feys or Rulers of a Seasonal Court. 
+- Queen Titania
+- Queen Mab
+- Ashe, the Elder Ent
+- Oberron (not yet released)
+
+**Option 1: Find a village**
+
+Some village will have a small structure to worship one of the Arh Fey.
+You can use them there or break them down and steal them. 
+
+**Option 2: Craft a Fey Altar:**
+
+1. 2x Fey Dust
+2. 3x Stone (forge:stone)
+3. 2x Iron Ingot
+4. a Diamond
+5. A sapling of a Fey Tree. 
+
+The sapling determines what the statue will look like. 
+
+***
