@@ -123,7 +123,8 @@ The sapling determines what the statue will look like.
 
 **Step Seven: Create one of the Pixie Summoning Scrolls**
 
-To create a summoning scroll you have to give items to the Fey altar by right clicking.
+To create a summoning scroll you have to give items to the Fey altar by right clicking with the item.
+Once you offered the correct combination of items it will turn into the desired item. 
 Items can be taken out by Shift-Right clicking with an empty hand or destroying the altar.
 
 **Summoning Scroll Spring Pixie:**
