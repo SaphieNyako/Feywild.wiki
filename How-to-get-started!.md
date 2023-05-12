@@ -120,3 +120,42 @@ You can use them there or break them down and steal them.
 The sapling determines what the statue will look like. 
 
 ***
+
+**Step Seven: Create one of the Pixie Summoning Scrolls**
+
+To create a summoning scroll you have to give items to the Fey altar by right clicking.
+Items can be taken out by Shift-Right clicking with an empty hand or destroying the altar.
+
+**Summoning Scroll Spring Pixie:**
+1. Summoning Scroll
+2. Spring Tree Sapling
+3. Oxeye Daisy
+4. Wheat Seeds
+5. Egg
+
+**Summoning Scroll Summer Pixie:**
+1. Summoning Scroll
+2. Summer Tree Sapling
+3. Sunflower
+4. Honeycomb
+5. Golden sword
+
+**Summoning Scroll Autumn Pixie:**
+1. Summoning Scroll
+2. Autumn Tree Sapling
+3. Carved Pumpkin
+4. Red or Brown Mushroom
+5. Iron Hoe
+
+**Summoning Scroll Winter Pixie:**
+1. Summoning Scroll
+2. Winter Tree Sapling
+3. Snowball
+4. Ice (block)
+5. Rotten Flesh
+
+
+***
+
+
+
