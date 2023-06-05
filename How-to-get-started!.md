@@ -180,7 +180,7 @@ The questline is unique to each of the seasonal pixies.
 
 **Step Nine: Obtain a Feywild Teleportation Orb**
 
-After doing a few quest the pixie will offer you to make a Feywild Teleportation Orb. 
+After doing a few quests the pixie will allow you to make a Feywild Teleportation Orb. 
 Once obtained you can teleport to the Feywild.
 
 (The Feywild dimension is still a work in progress)
