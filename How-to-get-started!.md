@@ -141,6 +141,14 @@ Each fey has one.
 In this menu you can turn on/off their ability, make them follow or stay 
 or you can dismiss them back into the summoning scroll.
 
+Fey Altar Recipe Pixie Orb;
+1. Ender Pearl
+2. Ender Pearl
+3. Fey Gem
+4. Fey Gem
+5. Fey Dust
+
+
 Every Fey has their own ability and menu!
 Spring Pixie - Will make nearby animals fall in love and breed.
 Autumn Pixie - Will harvest nearby crops.
