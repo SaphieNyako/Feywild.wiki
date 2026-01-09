@@ -150,9 +150,13 @@ Fey Altar Recipe Pixie Orb;
 
 
 Every Fey has their own ability and menu!
+
 Spring Pixie - Will make nearby animals fall in love and breed.
+
 Autumn Pixie - Will harvest nearby crops.
+
 Summer Pixie - Will make nearby crops grow.
+
 Winter Pixie - Will gather animal parts from nearby animals
 
 Have fun and see you in the Feywild!
