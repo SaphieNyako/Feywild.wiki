@@ -91,7 +91,9 @@ Craft a Fey Altar:
 Its a Shaped Recipe!
 
 Empty, Smooth Block, Empty
+
 Smooth Block, Fey Gem, SmoothBlock
+
 Empty, Smoot Slab, EMpty
 
 ***
@@ -103,74 +105,41 @@ Once you offered the correct combination of items it will turn into the desired 
 Items can be taken out by Shift-Right clicking with an empty hand or destroying the altar.
 
 **Summoning Scroll Spring Pixie:**
-1. Summoning Scroll
-2. Spring Tree Sapling
-3. Oxeye Daisy
-4. Wheat Seeds
-5. Egg
+1. Empty Summoning Scroll
+2. Fey Gem
+3. Any Flower(tag)
+4. Cake
+5. Any Wool(tag)
 
 **Summoning Scroll Summer Pixie:**
-1. Summoning Scroll
-2. Summer Tree Sapling
-3. Sunflower
+1. Empty Summoning Scroll
+2. Fey Gem
+3. Golden Sword
 4. Honeycomb
-5. Golden sword
+5. Melon (not elvish)
 
 **Summoning Scroll Autumn Pixie:**
-1. Summoning Scroll
-2. Autumn Tree Sapling
+1. Empty Summoning Scroll
+2. Fey Gem
 3. Carved Pumpkin
 4. Red or Brown Mushroom
-5. Iron Hoe
+5. Iron Hoe (1.19.2) or Any Hoe(tag, 1.20.1+)
 
 **Summoning Scroll Winter Pixie:**
-1. Summoning Scroll
-2. Winter Tree Sapling
+1. Empty Summoning Scroll
+2. Fey Gem
 3. Snowball
-4. Ice (block)
+4. Bone
 5. Rotten Flesh
 
 
 ***
 
-**Step Eight: Summon Your Pixie and start the quest**
-
-You can now summon your pixie by right clicking with the summoning scroll. 
-The pixie will follow or stay in place by shift right clicking. 
-
-You can find in your guide book how to better handle your Fey. 
-
-When you summoned a pixie you will also recieve an empty summoning scroll. 
-You can put your pixie back into the scroll by left clicking them with the empty summoning scroll. 
-
-Once summoned right click the pixie with a empty hand.
- 
-**You can now start your questline!**
-
-The questline is unique to each of the seasonal pixies.
-
-***
-
-**Step Nine: Obtain a Feywild Teleportation Orb**
-
-After doing a few quests the pixie will allow you to make a Feywild Teleportation Orb. 
-Once obtained you can teleport to the Feywild.
-
-(The Feywild dimension is still a work in progress)
-
-***
-**Step Ten: Obtain Fey ore/gems**
-
-To summon other Fey you will need Fey gems. 
-These can be obtained from Fey Ores found in the Feywild Dimension. 
-
-But be carefull not all denizens of the Feywild are friendly. 
-
-***
+Every Fey has their own ability and menu!
 
 Have fun and see you in the Feywild!
 
-This info is for 1.19 only. 1.16 is chapter 1 and doesn't contain all the new features introduced with chapter 2.
+This info is for Feywild 5.0 and Minecraft 1.19.2 + only. Other versions are no longer suported. 
 
 Can't find your answers?
 
