@@ -2,10 +2,10 @@
 
 !This info is for 1.19.2, 1.20.1 and 1.21.1 of Feywild 5.0, other versions aren't supported. 
 
-With the Feywild mod you can summon all different kinds of Fey. 
+With the Feywild mod you can summon different kinds of Fey. 
 Fey are the denizens of the Feywild. 
 For example the Seasonal Pixies. 
-All have different abilities. 
+All have their own abilities. 
 
 To do this you require a summoning scroll containing a fey. 
 
@@ -102,7 +102,6 @@ Empty, Smoot Slab, EMpty
 
 To create a summoning scroll you have to give items to the Fey altar by right clicking with the item.
 Once you offered the correct combination of items it will turn into the desired item. 
-Items can be taken out by Shift-Right clicking with an empty hand or destroying the altar.
 
 **Summoning Scroll Spring Pixie:**
 1. Empty Summoning Scroll
@@ -135,7 +134,18 @@ Items can be taken out by Shift-Right clicking with an empty hand or destroying 
 
 ***
 
+**Step Eight: Craft a Pixie Orb**
+
+By right clicking your fey with a Pixie Orb, you can open the Fey Menu. 
+Each fey has one. 
+In this menu you can turn on/off their ability, make them follow or stay 
+or you can dismiss them back into the summoning scroll.
+
 Every Fey has their own ability and menu!
+Spring Pixie - Will make nearby animals fall in love and breed.
+Autumn Pixie - Will harvest nearby crops.
+Summer Pixie - Will make nearby crops grow.
+Winter Pixie - Will gather animal parts from nearby animals
 
 Have fun and see you in the Feywild!
 
