@@ -19,10 +19,9 @@ Feywild has JEI integration so any recipe can be found with JEI.
 3. Fey ink bottle
 
 **To make Fey ink you need:**
-1. Fey dust
-2. an Ink sac
-3. a bottle
-4. A Mandrake
+1. an Ink sac
+2. a bottle
+3. A Mandrake
 
 ***
 
@@ -30,20 +29,21 @@ Feywild has JEI integration so any recipe can be found with JEI.
 
 **Option 1: Find a pixie and kill it.**
 
-Pixies can be found in the overworld. 
-Summer pixies can only be found in biomes tagged as hot.
-Winter pixies can only be found in biomes tagged as cold. 
+Pixies can be found in the overworld, and are more drawn to biomes with their prefered seasonal climate.
 
 **Option 2: Give a pixie some cookies.**
 
 Pixies love cookies, it heals them and wild pixies will follow you for a while. 
 If you give them a cookie they may give you fey dust.
 
-**Option 3: Find a Fey Tree.**
+**Option 3: Find Fey Gem ores.**
 
-As these trees are created by fey magic their leaves will drop fey dust.
+Deep in the mines of the overworld you can find fey gem ore blocks, these will drop fey gems. 
+Heating them up in a furnace will produce fey dust.
+
 
 ***
+
 **Step Two: Craft a guide book**
 
 **Option 1: Craft a guide book with a crafting table**
@@ -51,26 +51,17 @@ This requires:
 1. A book
 2. Fey dust
 
-**Option 2: Find a library**
-A library can be found in a Plains biome.
-There are not rare, but the more biomes are added with a modpack, the harder they are to find. 
-
-The librarian hold all kinds of books depending on what mods are installed. 
-(If you are missing some let us know!)
-
-On of the books is the Feywild Lexicon
 
 ***
-**Step Three: Find a mandrake seed**
 
-**Find a Fey tree.**
+**Step Three: create a mandrake root**
 
-The leaves of these tree often hold the seeds of a mandrake. 
+Combine 1 Feydust and 1 Poisoned Potato in a crafting table. 
 
 ***
 **Step Four: Plant and grow a mandrake**
 
-You can plant the mandrake seed in farmland. 
+You can plant the mandrake rootd in farmland. 
 Growing them requires bonemeal. 
 Carefull! Mandrakes are known to scream when being handled. 
 Ones grown you can pull them out.
@@ -85,37 +76,23 @@ Ones grown you can pull them out.
 3. Fey ink bottle
 
 **To make Fey ink you need:**
-1. Fey dust
-2. an Ink sac
-3. a bottle
-4. A Mandrake
+1. an Ink sac
+2. a bottle
+3. A Mandrake
 
 This can be crafted in any crafting table. 
 
 ***
 
-**Step Six: Find or Craft a Fey Altar**
+**Step Six:Craft a Fey Altar**
 
-The Fey Altars are statues of an Arch Feys or Rulers of a Seasonal Court. 
-- Queen Titania
-- Queen Mab
-- Ashe, the Elder Ent
-- Oberron (not yet released)
+Craft a Fey Altar:
 
-**Option 1: Find a village**
+Its a Shaped Recipe!
 
-Some village will have a small structure to worship one of the Arh Fey.
-You can use them there or break them down and steal them. 
-
-**Option 2: Craft a Fey Altar:**
-
-1. 2x Fey Dust
-2. 3x Stone (forge:stone)
-3. 2x Iron Ingot
-4. a Diamond
-5. A sapling of a Fey Tree. 
-
-The sapling determines what the statue will look like. 
+Empty, Smooth Block, Empty
+Smooth Block, Fey Gem, SmoothBlock
+Empty, Smoot Slab, EMpty
 
 ***
 
