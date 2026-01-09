@@ -84,7 +84,7 @@ This can be crafted in any crafting table.
 
 ***
 
-**Step Six:Craft a Fey Altar**
+**Step Six: Craft a Fey Altar**
 
 Craft a Fey Altar:
 
