@@ -1,17 +1,13 @@
 **How to get started with Feywild?**
 
-(This info is for 1.19 only. 1.16 is chapter 1 and doesn't contain all the new features introduced with chapter 2.)
+!This info is for 1.19.2, 1.20.1 and 1.21.1 of Feywild 5.0, other versions aren't supported. 
 
 With the Feywild mod you can summon all different kinds of Fey. 
 Fey are the denizens of the Feywild. 
-Pixies, Shroomlings, Mandragora and Tree ents can be summoned.
+For example the Seasonal Pixies. 
 All have different abilities. 
 
 To do this you require a summoning scroll containing a fey. 
-
-You start with a Pixie summoning scroll of a specific Seasonal Court. 
-The pixie will have a whole questline. 
-This is mostly for fun but it does give you a special item when completing. 
 
 ***
 
